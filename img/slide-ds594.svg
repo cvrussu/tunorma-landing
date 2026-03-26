@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <!-- Shield with checkmark - DS 594 compliance -->
+  <defs>
+    <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.15)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0.05)"/>
+    </linearGradient>
+  </defs>
+  <!-- Large shield -->
+  <path d="M250 40 L400 100 L400 220 C400 310 250 370 250 370 C250 370 100 310 100 220 L100 100 Z" fill="url(#sg1)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <!-- Inner shield -->
+  <path d="M250 80 L370 125 L370 215 C370 285 250 335 250 335 C250 335 130 285 130 215 L130 125 Z" fill="rgba(14,124,123,0.2)" stroke="rgba(14,124,123,0.4)" stroke-width="2"/>
+  <!-- Checkmark -->
+  <path d="M190 200 L230 240 L320 150" stroke="#F5A623" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Document lines -->
+  <rect x="320" y="260" width="90" height="110" rx="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <line x1="335" y1="285" x2="395" y2="285" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="335" y1="300" x2="395" y2="300" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="335" y1="315" x2="375" y2="315" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="335" y1="330" x2="385" y2="330" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="335" y1="345" x2="360" y2="345" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Small floating elements -->
+  <circle cx="80" cy="80" r="20" fill="rgba(245,166,35,0.15)" stroke="rgba(245,166,35,0.3)" stroke-width="1"/>
+  <text x="80" y="86" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" fill="rgba(245,166,35,0.6)">594</text>
+  <circle cx="420" cy="60" r="15" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <path d="M415 60 L418 63 L425 56" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

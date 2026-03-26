@@ -1,0 +1,3066 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuNorma — Cumplimiento DS 594 y Seguridad Laboral en Chile</title>
+    <meta name="description" content="Cumplimiento DS 594 para empresas en Chile. Extintores, botiquines, EPP certificados, auditorías de seguridad laboral y capacitaciones. Cotiza gratis en línea.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://gruporegulatorio.cl">
+    <meta property="og:title" content="TuNorma — Cumplimiento DS 594 y Seguridad Laboral en Chile">
+    <meta property="og:description" content="Extintores, botiquines, EPP certificados y auditorías DS 594 para tu empresa en Chile. Cotiza en minutos con nuestro calculador online.">
+    <meta property="og:image" content="img/og-image.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gruporegulatorio.cl">
+    <meta property="og:locale" content="es_CL">
+    <meta property="og:site_name" content="TuNorma">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "TuNorma — Grupo Regulatorio SpA",
+      "description": "Servicios de cumplimiento DS 594, seguridad laboral, extintores, botiquines, EPP, auditorías y capacitaciones para empresas en Chile.",
+      "url": "https://gruporegulatorio.cl",
+      "telephone": "+56981440854",
+      "email": "info@gruporegulatorio.cl",
+      "areaServed": { "@type": "Country", "name": "Chile" }
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+/* ============================================
+   VARIABLES & RESET
+   ============================================ */
+:root {
+  --primary: #1B3A5C;
+  --primary-dark: #12283F;
+  --accent: #0E7C7B;
+  --accent-light: #10918F;
+  --cta: #F5A623;
+  --cta-hover: #E6951A;
+  --white: #FFFFFF;
+  --light-bg: #F7F9FC;
+  --gray-100: #F1F3F5;
+  --gray-200: #E9ECEF;
+  --gray-400: #ADB5BD;
+  --gray-600: #6C757D;
+  --gray-800: #343A40;
+  --text: #2D3436;
+  --text-light: #636E72;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.12);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.16);
+  --radius: 8px;
+  --radius-lg: 12px;
+  --transition: all 0.3s ease;
+  --max-width: 1200px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--accent-light);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ============================================
+   TOP BAR (Leads)
+   ============================================ */
+.top-bar {
+  background: var(--cta);
+  color: var(--white);
+  text-align: center;
+  padding: 8px 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  position: relative;
+  z-index: 1001;
+}
+
+.top-bar a {
+  color: var(--white);
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+.top-bar .close-bar {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+/* ============================================
+   NAVBAR
+   ============================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 16px 0;
+  transition: var(--transition);
+  background: transparent;
+}
+
+.navbar.has-topbar {
+  top: 36px;
+}
+
+.navbar.scrolled {
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  padding: 10px 0;
+}
+
+.navbar.scrolled .nav-link {
+  color: var(--text);
+}
+
+.navbar.scrolled .nav-logo-text {
+  color: var(--primary);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-brand img {
+  height: 40px;
+  width: auto;
+}
+
+.nav-logo-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: -0.5px;
+  transition: var(--transition);
+}
+
+.nav-logo-text span {
+  color: var(--cta);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-link {
+  color: var(--white);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  transition: var(--transition);
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--cta);
+  transition: var(--transition);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: var(--cta);
+}
+
+.btn-cta-nav {
+  background: var(--cta);
+  color: var(--white) !important;
+  padding: 10px 24px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  transition: var(--transition);
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.btn-cta-nav:hover {
+  background: var(--cta-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  color: var(--white) !important;
+}
+
+/* Mobile Menu Toggle */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--white);
+  transition: var(--transition);
+}
+
+.navbar.scrolled .nav-toggle span {
+  background: var(--text);
+}
+
+/* ============================================
+   HERO CAROUSEL
+   ============================================ */
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to top, var(--white), transparent);
+  z-index: 5;
+}
+
+/* Carousel container */
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Individual slides */
+.hero-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 0 80px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+  z-index: 1;
+}
+
+.hero-slide.active {
+  position: relative;
+  opacity: 1;
+  visibility: visible;
+  z-index: 2;
+}
+
+/* Slide backgrounds */
+.hero-slide:nth-child(1) {
+  background: linear-gradient(135deg, #1B3A5C 0%, #12283F 60%, #0a1929 100%);
+}
+.hero-slide:nth-child(2) {
+  background: linear-gradient(135deg, #0E7C7B 0%, #0a5e5d 50%, #1B3A5C 100%);
+}
+.hero-slide:nth-child(3) {
+  background: linear-gradient(135deg, #1B3A5C 0%, #0E7C7B 70%, #0a5e5d 100%);
+}
+.hero-slide:nth-child(4) {
+  background: linear-gradient(135deg, #12283F 0%, #1B3A5C 50%, #0E7C7B 100%);
+}
+
+/* Slide overlay pattern */
+.hero-slide::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(14,124,123,0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(245,166,35,0.08) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+/* Slide content animation */
+.hero-slide .hero-content {
+  transform: translateY(20px);
+  opacity: 0;
+  transition: transform 0.6s ease 0.3s, opacity 0.6s ease 0.3s;
+}
+
+.hero-slide.active .hero-content {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.hero-slide .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-image {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  filter: drop-shadow(0 8px 32px rgba(0,0,0,0.3));
+  transform: translateY(10px);
+  opacity: 0;
+  transition: transform 0.7s ease 0.5s, opacity 0.7s ease 0.5s;
+}
+
+.hero-slide.active .hero-image img {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(14, 124, 123, 0.2);
+  border: 1px solid rgba(14, 124, 123, 0.4);
+  color: #5EDED8;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  font-size: 3.25rem;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.hero h1 .highlight {
+  color: var(--cta);
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 36px;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: var(--cta);
+  color: var(--white);
+  padding: 14px 32px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 1.0625rem;
+  transition: var(--transition);
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-primary:hover {
+  background: var(--cta-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245,166,35,0.4);
+  color: var(--white);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--white);
+  padding: 14px 32px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 1.0625rem;
+  transition: var(--transition);
+  border: 2px solid rgba(255,255,255,0.3);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-secondary:hover {
+  border-color: var(--white);
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+}
+
+/* Carousel Navigation Arrows */
+.hero-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: var(--white);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.25rem;
+  transition: var(--transition);
+}
+
+.hero-nav:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.hero-nav--prev {
+  left: 24px;
+}
+
+.hero-nav--next {
+  right: 24px;
+}
+
+/* Carousel Dots */
+.hero-dots {
+  position: absolute;
+  bottom: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 8;
+}
+
+.hero-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  border: 2px solid rgba(255,255,255,0.5);
+  cursor: pointer;
+  transition: var(--transition);
+  padding: 0;
+}
+
+.hero-dot.active {
+  background: var(--cta);
+  border-color: var(--cta);
+  transform: scale(1.2);
+}
+
+.hero-dot:hover {
+  background: rgba(255,255,255,0.6);
+}
+
+/* Stats bar (fixed at bottom of hero) */
+.hero-stats-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 6;
+  background: rgba(27, 58, 92, 0.85);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding: 20px 0;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+}
+
+.hero-stat {
+  text-align: center;
+}
+
+.hero-stat-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--cta);
+}
+
+.hero-stat-label {
+  font-size: 0.8125rem;
+  color: rgba(255,255,255,0.6);
+  margin-top: 4px;
+}
+
+/* Progress bar for auto-rotation */
+.hero-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--cta);
+  z-index: 10;
+  transition: width 5s linear;
+  width: 0%;
+}
+
+.hero-progress.running {
+  width: 100%;
+}
+
+/* ============================================
+   LOGOS DE CONFIANZA
+   ============================================ */
+.trust-logos {
+  background: var(--white);
+  padding: 48px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.trust-logos-inner {
+  text-align: center;
+}
+
+.trust-logos-label {
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gray-400);
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.trust-logos-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.trust-logo-item {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-400);
+  opacity: 0.6;
+  transition: var(--transition);
+  padding: 8px 16px;
+}
+
+.trust-logo-item:hover {
+  opacity: 1;
+}
+
+.trust-logo-item img {
+  height: 40px;
+  filter: grayscale(100%);
+  opacity: 0.5;
+  transition: var(--transition);
+}
+
+.trust-logo-item:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+/* ============================================
+   SECTIONS COMMON
+   ============================================ */
+.section {
+  padding: 80px 0;
+}
+
+.section-alt {
+  background: var(--light-bg);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 48px;
+}
+
+.section-tag {
+  display: inline-block;
+  background: rgba(14, 124, 123, 0.1);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.section-desc {
+  font-size: 1.0625rem;
+  color: var(--text-light);
+  line-height: 1.7;
+}
+
+/* ============================================
+   SERVICIOS (6 Cards)
+   ============================================ */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  border: 1px solid var(--gray-200);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--accent);
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--cta));
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.service-card h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  font-size: 0.9375rem;
+  color: var(--text-light);
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.service-price {
+  display: inline-block;
+  background: rgba(14, 124, 123, 0.08);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.service-card .btn-service {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: var(--primary);
+  color: var(--white);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.service-card .btn-service:hover {
+  background: var(--accent);
+  color: var(--white);
+}
+
+/* ============================================
+   COTIZADOR
+   ============================================ */
+.cotizador-section {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  padding: 80px 0;
+}
+
+.cotizador-section .section-title {
+  color: var(--white);
+}
+
+.cotizador-section .section-desc {
+  color: rgba(255,255,255,0.7);
+}
+
+.cotizador-section .section-tag {
+  background: rgba(14,124,123,0.3);
+  color: #5EDED8;
+}
+
+.cotizador-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.cotizador-form {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-lg);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 0.9375rem;
+  color: var(--text);
+  transition: var(--transition);
+  background: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(14,124,123,0.15);
+}
+
+.form-group input::placeholder {
+  color: var(--gray-400);
+}
+
+.services-checkboxes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: 0.8125rem;
+}
+
+.checkbox-item:hover {
+  border-color: var(--accent);
+  background: rgba(14,124,123,0.03);
+}
+
+.checkbox-item input[type="checkbox"] {
+  width: auto;
+  accent-color: var(--accent);
+}
+
+.checkbox-item.checked {
+  border-color: var(--accent);
+  background: rgba(14,124,123,0.05);
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background: var(--cta);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-submit:hover {
+  background: var(--cta-hover);
+  transform: translateY(-1px);
+}
+
+.cotizador-result {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  color: var(--white);
+}
+
+.cotizador-result h3 {
+  font-size: 1.25rem;
+  margin-bottom: 24px;
+  color: var(--white);
+}
+
+.result-price {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--cta);
+  margin: 24px 0;
+}
+
+.result-price small {
+  font-size: 1rem;
+  font-weight: 400;
+  color: rgba(255,255,255,0.6);
+}
+
+.result-breakdown {
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.result-breakdown li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.9375rem;
+}
+
+.result-breakdown li:last-child {
+  border-bottom: none;
+}
+
+.result-note {
+  font-size: 0.8125rem;
+  color: rgba(255,255,255,0.5);
+  margin-top: 16px;
+}
+
+/* ============================================
+   POR QUE NOSOTROS
+   ============================================ */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.why-card {
+  text-align: center;
+  padding: 40px 32px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-200);
+  transition: var(--transition);
+}
+
+.why-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.why-icon {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.why-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.why-card p {
+  font-size: 0.9375rem;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+/* ============================================
+   TESTIMONIOS
+   ============================================ */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonial-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  border: 1px solid var(--gray-200);
+  transition: var(--transition);
+}
+
+.testimonial-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.testimonial-stars {
+  color: var(--cta);
+  font-size: 1.125rem;
+  margin-bottom: 16px;
+}
+
+.testimonial-text {
+  font-size: 0.9375rem;
+  color: var(--text);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.testimonial-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.testimonial-name {
+  font-weight: 700;
+  font-size: 0.9375rem;
+  color: var(--primary);
+}
+
+.testimonial-role {
+  font-size: 0.8125rem;
+  color: var(--text-light);
+}
+
+/* ============================================
+   FAQ
+   ============================================ */
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.faq-item.active {
+  border-color: var(--accent);
+}
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  background: var(--white);
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: left;
+  transition: var(--transition);
+}
+
+.faq-question:hover {
+  color: var(--accent);
+}
+
+.faq-icon {
+  font-size: 1.25rem;
+  color: var(--accent);
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faq-answer-inner {
+  padding: 0 24px 18px;
+  font-size: 0.9375rem;
+  color: var(--text-light);
+  line-height: 1.7;
+}
+
+/* ============================================
+   CONTACT FORM
+   ============================================ */
+.contact-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.contact-form .form-group {
+  margin-bottom: 16px;
+}
+
+.contact-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--gray-800);
+  font-size: 0.875rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(14, 124, 123, 0.1);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.contact-form .btn-submit {
+  width: 100%;
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .contact-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   CTA FINAL
+   ============================================ */
+.cta-final {
+  background: linear-gradient(135deg, var(--cta) 0%, #E8940F 100%);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.cta-final h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.cta-final p {
+  font-size: 1.125rem;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 32px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-cta-final {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--white);
+  color: var(--primary);
+  padding: 16px 40px;
+  border-radius: var(--radius);
+  font-size: 1.125rem;
+  font-weight: 700;
+  transition: var(--transition);
+  border: none;
+  cursor: pointer;
+}
+
+.btn-cta-final:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  color: var(--primary);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.site-footer {
+  background: var(--primary-dark);
+  color: rgba(255,255,255,0.7);
+  padding: 64px 0 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+
+.footer-brand p {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  margin-top: 16px;
+  color: rgba(255,255,255,0.5);
+}
+
+.footer-col h4 {
+  color: var(--white);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9375rem;
+  transition: var(--transition);
+}
+
+.footer-col ul li a:hover {
+  color: var(--cta);
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-size: 0.9375rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8125rem;
+  color: rgba(255,255,255,0.4);
+}
+
+/* ============================================
+   CHATBOT WIDGET
+   ============================================ */
+.chatbot-toggle {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  z-index: 999;
+  transition: var(--transition);
+}
+
+.chatbot-toggle:hover {
+  background: var(--accent-light);
+  transform: scale(1.05);
+}
+
+.chatbot-window {
+  position: fixed;
+  bottom: 100px;
+  right: 24px;
+  width: 380px;
+  height: 520px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+  z-index: 999;
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chatbot-window.open {
+  display: flex;
+}
+
+.chatbot-header {
+  background: var(--primary);
+  color: var(--white);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chatbot-header-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chatbot-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.chatbot-header-name {
+  font-weight: 700;
+  font-size: 0.9375rem;
+}
+
+.chatbot-header-status {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+.chatbot-close {
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.chatbot-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-message {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.chat-message.bot {
+  background: var(--gray-100);
+  color: var(--text);
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+.chat-message.user {
+  background: var(--accent);
+  color: var(--white);
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+
+.chatbot-input-area {
+  padding: 12px 16px;
+  border-top: 1px solid var(--gray-200);
+  display: flex;
+  gap: 8px;
+}
+
+.chatbot-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid var(--gray-200);
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+.chatbot-input:focus {
+  border-color: var(--accent);
+}
+
+.chatbot-send {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.chatbot-send:hover {
+  background: var(--accent-light);
+}
+
+.chat-typing {
+  display: flex;
+  gap: 4px;
+  padding: 10px 14px;
+  background: var(--gray-100);
+  border-radius: 12px;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+.chat-typing span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gray-400);
+  animation: typing 1.2s infinite;
+}
+
+.chat-typing span:nth-child(2) { animation-delay: 0.2s; }
+.chat-typing span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes typing {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30% { transform: translateY(-4px); opacity: 1; }
+}
+
+/* ============================================
+   LEAD POPUP
+   ============================================ */
+.lead-popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.lead-popup-overlay.active {
+  display: flex;
+}
+
+.lead-popup {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  max-width: 480px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.lead-popup-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--gray-400);
+}
+
+.lead-popup h3 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.lead-popup p {
+  color: var(--text-light);
+  margin-bottom: 24px;
+  font-size: 0.9375rem;
+}
+
+.lead-popup .form-group {
+  margin-bottom: 16px;
+}
+
+/* ============================================
+   PAGE TEMPLATES
+   ============================================ */
+.page-header {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  padding: 140px 0 60px;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.page-header p {
+  color: rgba(255,255,255,0.7);
+  font-size: 1.125rem;
+  margin-top: 12px;
+}
+
+.page-content {
+  padding: 60px 0;
+}
+
+.page-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 16px;
+  margin-top: 32px;
+}
+
+.page-content p {
+  margin-bottom: 16px;
+  line-height: 1.7;
+  color: var(--text-light);
+}
+
+/* ============================================
+   404 PAGE
+   ============================================ */
+.error-404 {
+  text-align: center;
+  padding: 120px 0;
+}
+
+.error-404 h1 {
+  font-size: 8rem;
+  font-weight: 800;
+  color: var(--gray-200);
+  line-height: 1;
+}
+
+.error-404 h2 {
+  font-size: 1.75rem;
+  color: var(--primary);
+  margin: 16px 0;
+}
+
+.error-404 p {
+  color: var(--text-light);
+  margin-bottom: 32px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .services-grid,
+  .why-grid,
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cotizador-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    flex-direction: column;
+    padding: 20px;
+    gap: 0;
+    box-shadow: var(--shadow-md);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links .nav-link {
+    color: var(--text);
+    padding: 12px 0;
+    width: 100%;
+    border-bottom: 1px solid var(--gray-100);
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .hero-slide {
+    padding: 100px 0 100px;
+  }
+
+  .hero-slide .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-image {
+    order: -1;
+  }
+
+  .hero-image img {
+    max-width: 280px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-stats {
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-nav {
+    width: 36px;
+    height: 36px;
+    font-size: 0.875rem;
+  }
+
+  .hero-nav--prev {
+    left: 12px;
+  }
+
+  .hero-nav--next {
+    right: 12px;
+  }
+
+  .hero-dots {
+    bottom: 80px;
+  }
+
+  .hero-stats-bar {
+    padding: 16px 0;
+  }
+
+  .hero-stat-number {
+    font-size: 1.5rem;
+  }
+
+  .services-grid,
+  .why-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .services-checkboxes {
+    grid-template-columns: 1fr;
+  }
+
+  .chatbot-window {
+    width: calc(100% - 32px);
+    right: 16px;
+    bottom: 90px;
+    height: 450px;
+  }
+
+  .cta-final h2 {
+    font-size: 1.75rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero-nav {
+    display: none;
+  }
+
+  .hero-dots {
+    bottom: 70px;
+    gap: 8px;
+  }
+
+  .hero-dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .result-price {
+    font-size: 2.25rem;
+  }
+
+  .cotizador-form {
+    padding: 24px;
+  }
+
+  .lead-popup {
+    padding: 28px;
+  }
+}
+
+/* ============================================
+   21ST.DEV DESIGN IMPROVEMENTS
+   Appended 2026-03-22 — additive only
+   ============================================ */
+
+/* ------------------------------------------
+   1. SCROLL ANIMATIONS — data-animate system
+   ------------------------------------------
+   Elements tagged with [data-animate] start invisible and
+   slide up. The JS Intersection Observer (added in functions.php)
+   adds .is-visible once they enter the viewport.
+*/
+[data-animate] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+[data-animate].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered delay variants for grid children */
+[data-animate-delay="1"] { transition-delay: 0.10s; }
+[data-animate-delay="2"] { transition-delay: 0.20s; }
+[data-animate-delay="3"] { transition-delay: 0.30s; }
+[data-animate-delay="4"] { transition-delay: 0.40s; }
+[data-animate-delay="5"] { transition-delay: 0.50s; }
+[data-animate-delay="6"] { transition-delay: 0.60s; }
+
+/* ------------------------------------------
+   2. HERO GLOW EFFECT
+   Radial-gradient teal glow injected behind hero content
+   without touching the existing gradient backgrounds.
+------------------------------------------*/
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 60% at 30% 50%, rgba(14, 124, 123, 0.28) 0%, transparent 65%),
+    radial-gradient(ellipse 45% 45% at 75% 20%, rgba(245, 166, 35, 0.10) 0%, transparent 55%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ------------------------------------------
+   3. BODY GRADIENT — subtle navy-to-dark background
+------------------------------------------*/
+body {
+  background: linear-gradient(180deg, #f7f9fc 0%, #eef2f7 100%);
+  background-attachment: fixed;
+}
+
+/* ------------------------------------------
+   4. SECTION WHITESPACE — 96px minimum padding
+------------------------------------------*/
+.section {
+  padding: 96px 0;
+}
+
+/* Override the responsive reduction only on medium screens
+   (keep mobile 60px as-is) */
+@media (min-width: 769px) {
+  .section {
+    padding: 96px 0;
+  }
+}
+
+/* ------------------------------------------
+   5. HERO HEADLINE — clamp() fluid typography
+------------------------------------------*/
+.hero h1 {
+  font-size: clamp(1.875rem, 4.5vw + 0.5rem, 3.5rem);
+}
+
+/* ------------------------------------------
+   6. SERVICE CARDS — border microdetail + enhanced hover
+------------------------------------------*/
+.service-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  /* Stack on top of existing border-color so both are available */
+  box-shadow: 0 1px 4px rgba(27, 58, 92, 0.06);
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(14, 124, 123, 0.20);
+  border-color: rgba(14, 124, 123, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* ------------------------------------------
+   7. WHY CARDS — border microdetail + teal glow hover
+------------------------------------------*/
+.why-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.why-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(14, 124, 123, 0.20);
+  border-color: rgba(14, 124, 123, 0.30);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* ------------------------------------------
+   8. TESTIMONIAL CARDS — border microdetail
+------------------------------------------*/
+.testimonial-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(14, 124, 123, 0.15);
+  border-color: rgba(14, 124, 123, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* ------------------------------------------
+   9. SECTION HEADER ANIMATE PRESET
+   Auto-apply [data-animate] behaviour to section headers
+------------------------------------------*/
+.section-header {
+  /* Will be driven by JS adding .is-visible when [data-animate] is present */
+}
+
+/* ------------------------------------------
+   10. TRUST LOGOS — subtle glow on hover
+------------------------------------------*/
+.trust-logo-item:hover {
+  color: var(--accent);
+  text-shadow: 0 0 12px rgba(14, 124, 123, 0.4);
+}
+
+/* ------------------------------------------
+   11. COTIZADOR SECTION — enhanced glow border
+------------------------------------------*/
+.cotizador-result {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* ------------------------------------------
+   12. FOOTER — deep dark gradient matching palette
+------------------------------------------*/
+.site-footer {
+  background: linear-gradient(160deg, #12283F 0%, #0a1929 100%);
+}
+
+/* ------------------------------------------
+   13. CTA FINAL — teal glow pulse on button
+------------------------------------------*/
+.btn-cta-final {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-cta-final::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: radial-gradient(circle, rgba(14, 124, 123, 0.3) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.btn-cta-final:hover::after {
+  opacity: 1;
+}
+
+/* ------------------------------------------
+   14. NAVBAR SCROLLED — refined glass effect
+------------------------------------------*/
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(27, 58, 92, 0.08), 0 4px 16px rgba(27, 58, 92, 0.06);
+}
+
+/* ------------------------------------------
+   15. HERO STATS BAR — glass polish
+------------------------------------------*/
+.hero-stats-bar {
+  background: rgba(18, 40, 63, 0.90);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ------------------------------------------
+   REDUCED MOTION — respect user preferences
+------------------------------------------*/
+@media (prefers-reduced-motion: reduce) {
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+    </style>
+</head>
+<body>
+
+<!-- Barra Superior de Leads -->
+<div class="top-bar" id="topBar">
+    Auditoria gratuita esta semana &mdash; <a href="#cotizador">Agenda ahora</a>
+    <button class="close-bar" id="closeTopBar" aria-label="Cerrar">&times;</button>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar has-topbar" id="navbar">
+    <div class="nav-inner">
+        <a href="#inicio" class="nav-brand">
+            <span class="nav-logo-text">Tu<span>Norma</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#servicios" class="nav-link">Servicios</a></li>
+            <li><a href="#cotizador" class="nav-link">Cotizador</a></li>
+            <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+            <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            <li><a href="#faq" class="nav-link">FAQ</a></li>
+            <li><a href="#cotizador" class="btn-cta-nav">Auditoria Gratis</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- HERO CAROUSEL -->
+<section class="hero" id="inicio">
+    <div class="hero-progress" id="heroProgress"></div>
+    <div class="hero-carousel" id="heroCarousel">
+        <div class="hero-slide active" data-slide="0">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-badge">Normativa DS 594</span>
+                    <h1>¿Tu empresa cumple con el <span class="highlight">DS 594</span>?</h1>
+                    <p class="hero-subtitle">Evita multas de hasta 60 UTM. Aseguramos el cumplimiento normativo de tu empresa con servicios certificados de seguridad laboral.</p>
+                    <div class="hero-buttons">
+                        <a href="#cotizador" class="btn-primary">Auditoria Gratis &rarr;</a>
+                        <a href="#servicios" class="btn-secondary">Ver Servicios</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="img/slide-ds594.svg" alt="Cumplimiento DS 594">
+                </div>
+            </div>
+        </div>
+        <div class="hero-slide" data-slide="1">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-badge">Servicio Certificado</span>
+                    <h1>Extintores <span class="highlight">certificados</span> DS 594</h1>
+                    <p class="hero-subtitle">Venta, recarga y mantencion de extintores con certificacion oficial. Entrega en 24-48 horas en todo Chile.</p>
+                    <div class="hero-buttons">
+                        <a href="#cotizador" class="btn-primary">Cotizar Ahora &rarr;</a>
+                        <a href="#servicios" class="btn-secondary">Todos los Servicios</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="img/slide-extintores.svg" alt="Extintores certificados">
+                </div>
+            </div>
+        </div>
+        <div class="hero-slide" data-slide="2">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-badge">Cursos Certificados</span>
+                    <h1>Capacitacion <span class="highlight">RCP</span> y Primeros Auxilios</h1>
+                    <p class="hero-subtitle">Protege a tu equipo con cursos certificados. Formacion practica impartida por profesionales de emergencias.</p>
+                    <div class="hero-buttons">
+                        <a href="#cotizador" class="btn-primary">Ver Cursos &rarr;</a>
+                        <a href="#cotizador" class="btn-secondary">Cotizar</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="img/slide-capacitacion.svg" alt="Capacitacion RCP">
+                </div>
+            </div>
+        </div>
+        <div class="hero-slide" data-slide="3">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-badge">Primera Auditoria Gratis</span>
+                    <h1>Auditoria integral en <span class="highlight">48 horas</span></h1>
+                    <p class="hero-subtitle">Evaluamos el cumplimiento completo de tu empresa. Informe detallado con plan de accion para superar cualquier fiscalizacion.</p>
+                    <div class="hero-buttons">
+                        <a href="#cotizador" class="btn-primary">Agendar Ahora &rarr;</a>
+                        <a href="#faq" class="btn-secondary">Mas Informacion</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="img/slide-auditoria.svg" alt="Auditoria integral">
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="hero-nav hero-nav--prev" id="heroPrev" aria-label="Anterior">&#10094;</button>
+    <button class="hero-nav hero-nav--next" id="heroNext" aria-label="Siguiente">&#10095;</button>
+    <div class="hero-dots" id="heroDots">
+        <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+        <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+    </div>
+    <div class="hero-stats-bar">
+        <div class="container">
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-number">500+</div>
+                    <div class="hero-stat-label">Empresas atendidas</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">98%</div>
+                    <div class="hero-stat-label">Aprobacion fiscalizacion</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">2hrs</div>
+                    <div class="hero-stat-label">Tiempo de respuesta</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LOGOS DE CONFIANZA -->
+<section class="trust-logos">
+    <div class="container">
+        <div class="trust-logos-inner">
+            <p class="trust-logos-label">Trabajamos bajo los estandares de</p>
+            <div class="trust-logos-grid">
+                <div class="trust-logo-item">SUSESO</div>
+                <div class="trust-logo-item">ISP</div>
+                <div class="trust-logo-item">SEREMI Salud</div>
+                <div class="trust-logo-item">Mutual de Seguridad</div>
+                <div class="trust-logo-item">ACHS</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="section section-alt" id="servicios">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Servicios</span>
+            <h2 class="section-title">Soluciones integrales de seguridad laboral</h2>
+            <p class="section-desc">Todo lo que tu empresa necesita para cumplir con el DS 594 y mantener un ambiente de trabajo seguro.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-icon">&#128293;</span>
+                <h3>Extintores y Recarga DS 594</h3>
+                <p>Venta, recarga y mantencion de extintores certificados. Cumplimos con todos los requisitos del DS 594.</p>
+                <span class="service-price">Desde $15.000</span>
+                <a href="#cotizador" class="btn-service">Cotizar</a>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">&#129520;</span>
+                <h3>Botiquines Certificados</h3>
+                <p>Botiquines de primeros auxilios completos y certificados segun normativa vigente para tu empresa.</p>
+                <span class="service-price">Desde $25.000</span>
+                <a href="#cotizador" class="btn-service">Cotizar</a>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">&#129466;</span>
+                <h3>EPP y Senaletica</h3>
+                <p>Equipos de proteccion personal y senaletica de seguridad homologada para todos los rubros.</p>
+                <span class="service-price">Desde $12.000</span>
+                <a href="#cotizador" class="btn-service">Cotizar</a>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">&#128203;</span>
+                <h3>Auditoria de Cumplimiento</h3>
+                <p>Evaluamos el cumplimiento integral de tu empresa con el DS 594. Informe detallado con plan de accion.</p>
+                <span class="service-price">Desde $90.000</span>
+                <a href="#cotizador" class="btn-service">Contratar</a>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">&#128680;</span>
+                <h3>Plan Emergencia y Evacuacion</h3>
+                <p>Diseno e implementacion de planes de emergencia y evacuacion adaptados a tu empresa.</p>
+                <span class="service-price">Desde $120.000</span>
+                <a href="#cotizador" class="btn-service">Contratar</a>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">&#127891;</span>
+                <h3>Capacitacion RCP / Primeros Auxilios</h3>
+                <p>Cursos certificados de RCP y primeros auxilios para tus trabajadores. Incluye certificacion.</p>
+                <span class="service-price">Desde $80.000</span>
+                <a href="#cotizador" class="btn-service">Inscribir</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COTIZADOR -->
+<section class="cotizador-section" id="cotizador">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Cotizador</span>
+            <h2 class="section-title">Cotiza tu servicio al instante</h2>
+            <p class="section-desc">Selecciona los servicios que necesitas y obtendras un precio estimado en tiempo real.</p>
+        </div>
+        <div class="cotizador-wrapper">
+            <div class="cotizador-form">
+                <form id="cotizadorForm">
+                    <div class="form-group">
+                        <label for="cotEmpresa">Nombre de la empresa</label>
+                        <input type="text" id="cotEmpresa" name="empresa" placeholder="Ej: Constructora ABC" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cotRubro">Rubro</label>
+                        <select id="cotRubro" name="rubro" required>
+                            <option value="">Selecciona un rubro</option>
+                            <option value="construccion">Construccion</option>
+                            <option value="manufactura">Manufactura</option>
+                            <option value="comercio">Comercio</option>
+                            <option value="servicios">Servicios</option>
+                            <option value="mineria">Mineria</option>
+                            <option value="transporte">Transporte</option>
+                            <option value="alimentos">Alimentos</option>
+                            <option value="salud">Salud</option>
+                            <option value="educacion">Educacion</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="cotTrabajadores">Numero de trabajadores</label>
+                        <input type="number" id="cotTrabajadores" name="trabajadores" min="1" max="5000" placeholder="Ej: 25" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Servicios requeridos</label>
+                        <div class="services-checkboxes">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="servicios[]" value="extintores" data-precio="15000">
+                                &#128293; Extintores
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="servicios[]" value="botiquines" data-precio="25000">
+                                &#129520; Botiquines
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="servicios[]" value="epp" data-precio="12000">
+                                &#129466; EPP
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="servicios[]" value="auditoria" data-precio="90000">
+                                &#128203; Auditoria
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="servicios[]" value="emergencia" data-precio="120000">
+                                &#128680; Plan Emergencia
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="servicios[]" value="capacitacion" data-precio="80000">
+                                &#127891; Capacitacion
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cotEmail">Email de contacto</label>
+                        <input type="email" id="cotEmail" name="email" placeholder="tu@empresa.cl" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cotTelefono">Telefono (opcional)</label>
+                        <input type="tel" id="cotTelefono" name="telefono" placeholder="+56 9 1234 5678">
+                    </div>
+                    <button type="submit" class="btn-submit">Solicitar Cotizacion via WhatsApp</button>
+                </form>
+            </div>
+            <div class="cotizador-result" id="cotizadorResult">
+                <h3>Resumen de tu cotizacion</h3>
+                <p style="color: rgba(255,255,255,0.6); font-size: 0.9375rem;">Selecciona servicios para ver el precio estimado en tiempo real.</p>
+                <div class="result-price" id="resultPrecio">$0</div>
+                <small style="color: rgba(255,255,255,0.5);">+ IVA | Precio estimado</small>
+                <ul class="result-breakdown" id="resultBreakdown"></ul>
+                <p class="result-note">* Precio referencial. El valor final depende de las condiciones especificas de tu empresa. Te contactaremos para una cotizacion detallada.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- POR QUE NOSOTROS -->
+<section class="section" id="nosotros">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Diferenciadores</span>
+            <h2 class="section-title">¿Por que elegir TuNorma?</h2>
+            <p class="section-desc">Nos diferenciamos por la velocidad, calidad y transparencia en cada servicio.</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card">
+                <span class="why-icon">&#9889;</span>
+                <h3>Respuesta en 2 horas</h3>
+                <p>Nos contactamos contigo en maximo 2 horas habiles. Sin esperas interminables ni respuestas automaticas.</p>
+            </div>
+            <div class="why-card">
+                <span class="why-icon">&#9989;</span>
+                <h3>Certificacion inmediata</h3>
+                <p>Todos nuestros servicios incluyen certificacion oficial valida para fiscalizaciones de la SEREMI y mutuales.</p>
+            </div>
+            <div class="why-card">
+                <span class="why-icon">&#128176;</span>
+                <h3>Precio sin sorpresas</h3>
+                <p>Cotizacion clara desde el inicio. Sin costos ocultos, sin cargos adicionales. Lo que cotizamos es lo que pagas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="section section-alt" id="testimonios">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Testimonios</span>
+            <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-text">"Contratamos la auditoria completa y en menos de 48 horas teniamos el informe con todas las correcciones necesarias. Pasamos la fiscalizacion sin observaciones."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">CR</div>
+                    <div>
+                        <div class="testimonial-name">Carlos Reyes</div>
+                        <div class="testimonial-role">Gerente, Constructora Altamar</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-text">"Excelente servicio de extintores. Llegaron el mismo dia, instalaron todo y nos dejaron la certificacion al instante. Muy profesionales."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">MV</div>
+                    <div>
+                        <div class="testimonial-name">Maria Valenzuela</div>
+                        <div class="testimonial-role">Adm. Operaciones, Logistica Sur</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-text">"La capacitacion de RCP fue muy completa y practica. Los trabajadores quedaron conformes y ahora nos sentimos mas preparados ante emergencias."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">JP</div>
+                    <div>
+                        <div class="testimonial-name">Jose Perez</div>
+                        <div class="testimonial-role">Prevencionista, Alimentos del Valle</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section section-alt" id="contacto">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Contacto</span>
+            <h2 class="section-title">Escribenos directamente</h2>
+            <p class="section-desc">Responderemos tu consulta en maximo 2 horas habiles.</p>
+        </div>
+        <div class="contact-wrapper">
+            <form id="contactForm" class="contact-form">
+                <div class="contact-form-grid">
+                    <div class="form-group">
+                        <label for="contactNombre">Nombre</label>
+                        <input type="text" id="contactNombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email</label>
+                        <input type="email" id="contactEmail" name="email" placeholder="tu@empresa.cl" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactTelefono">Telefono (opcional)</label>
+                        <input type="tel" id="contactTelefono" name="telefono" placeholder="+56 9 1234 5678">
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmpresa">Empresa (opcional)</label>
+                        <input type="text" id="contactEmpresa" name="empresa" placeholder="Nombre de tu empresa">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="contactMensaje">Mensaje</label>
+                    <textarea id="contactMensaje" name="mensaje" rows="4" placeholder="¿En que podemos ayudarte?" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">FAQ</span>
+            <h2 class="section-title">Preguntas frecuentes</h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question">¿Cada cuanto tiempo debo recargar los extintores?<span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Segun el DS 594, los extintores deben ser recargados anualmente o despues de cada uso, lo que ocurra primero. Ademas, deben tener mantencion cada 5 anos. En TuNorma nos encargamos de recordarte las fechas y coordinar la recarga oportunamente.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">¿Que pasa si me fiscalizan y no cumplo con el DS 594?<span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Las multas por incumplimiento del DS 594 pueden llegar hasta 60 UTM (aproximadamente $4.000.000 CLP). La SEREMI de Salud puede aplicar multas, clausuras temporales e incluso denuncias al Ministerio Publico en casos graves. Con nuestra auditoria preventiva evitas estos riesgos.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">¿Cuanto demoran en entregar los servicios?<span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Nos contactamos contigo en maximo 2 horas. Extintores y botiquines se entregan en 24-48 horas. Auditorias e informes en 3-5 dias habiles. Capacitaciones se agendan segun disponibilidad, generalmente dentro de la misma semana.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">¿Atienden en regiones fuera de Santiago?<span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Si, atendemos a nivel nacional. Tenemos cobertura en todas las regiones de Chile para extintores, botiquines y EPP. Auditorias y capacitaciones presenciales estan disponibles en la Region Metropolitana, Valparaiso, y Biobio. Para otras regiones, ofrecemos modalidad remota o coordinamos visitas especiales.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">¿Emiten factura electronica?<span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-inner">Si, emitimos factura electronica y boleta. Al momento de la compra puedes elegir el tipo de documento que necesitas. Para factura, solo necesitamos tu RUT, razon social, giro comercial y email SII. El DTE se envia dentro de las 24 horas siguientes a la compra.</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+    <div class="container">
+        <h2>Asegura el cumplimiento de tu empresa hoy</h2>
+        <p>Habla con un especialista y recibe una auditoria gratuita para tu empresa.</p>
+        <a href="#cotizador" class="btn-cta-final">Hablar con un Especialista &rarr;</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo-text" style="color:#fff;">Tu<span>Norma</span></span>
+                <p>Grupo Regulatorio SpA - Soluciones integrales en seguridad laboral y cumplimiento normativo DS 594 para empresas en Chile.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="#servicios">Extintores y Recarga</a></li>
+                    <li><a href="#servicios">Botiquines Certificados</a></li>
+                    <li><a href="#servicios">EPP y Senaletica</a></li>
+                    <li><a href="#servicios">Auditoria de Cumplimiento</a></li>
+                    <li><a href="#servicios">Plan de Emergencia</a></li>
+                    <li><a href="#servicios">Capacitacion RCP</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#faq">Preguntas Frecuentes</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <div class="footer-contact-item">&#9993; <a href="mailto:info@gruporegulatorio.cl">info@gruporegulatorio.cl</a></div>
+                <div class="footer-contact-item">&#128241; <a href="https://wa.me/56981440854">+56 9 8144 0854</a></div>
+                <div class="footer-contact-item">&#127758; <a href="https://gruporegulatorio.cl">gruporegulatorio.cl</a></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Grupo Regulatorio SpA. Todos los derechos reservados.</span>
+            <span>TuNorma - Tu empresa siempre al dia</span>
+        </div>
+    </div>
+</footer>
+
+<!-- CHATBOT WIDGET -->
+<button class="chatbot-toggle" id="chatbotToggle" aria-label="Abrir chat">&#128172;</button>
+<div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+        <div class="chatbot-header-info">
+            <div class="chatbot-avatar">&#129302;</div>
+            <div>
+                <div class="chatbot-header-name">Asistente TuNorma</div>
+                <div class="chatbot-header-status">En linea</div>
+            </div>
+        </div>
+        <button class="chatbot-close" id="chatbotClose" aria-label="Cerrar chat">&times;</button>
+    </div>
+    <div class="chatbot-messages" id="chatbotMessages">
+        <div class="chat-message bot">
+            Hola, soy el asistente de TuNorma. ¿En que te puedo ayudar con seguridad laboral y normativa DS 594?
+        </div>
+        <div class="chat-message bot">
+            Para una respuesta inmediata, escribe tu consulta aqui o contactanos directo por WhatsApp: <a href="https://wa.me/56981440854" target="_blank" style="color:var(--accent);">+56 9 8144 0854</a>
+        </div>
+    </div>
+    <div class="chatbot-input-area">
+        <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Escribe tu mensaje..." autocomplete="off">
+        <button class="chatbot-send" id="chatbotSend" aria-label="Enviar">&#10148;</button>
+    </div>
+</div>
+
+<!-- LEAD POPUP -->
+<div class="lead-popup-overlay" id="leadPopup">
+    <div class="lead-popup">
+        <button class="lead-popup-close" id="leadPopupClose">&times;</button>
+        <h3>Descarga gratis: Checklist DS 594</h3>
+        <p>Verifica si tu empresa cumple con la normativa. Recibe el checklist completo en tu email.</p>
+        <form id="leadForm">
+            <div class="form-group">
+                <label for="leadNombre">Nombre</label>
+                <input type="text" id="leadNombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="leadEmail">Email corporativo</label>
+                <input type="email" id="leadEmail" name="email" placeholder="tu@empresa.cl" required>
+            </div>
+            <div class="form-group">
+                <label for="leadEmpresa">Empresa</label>
+                <input type="text" id="leadEmpresa" name="empresa" placeholder="Nombre de tu empresa">
+            </div>
+            <button type="submit" class="btn-submit">Descargar Checklist Gratis</button>
+        </form>
+    </div>
+</div>
+
+<script>
+// ===== CHATBOT STATIC =====
+(function() {
+  var toggle = document.getElementById('chatbotToggle');
+  var win = document.getElementById('chatbotWindow');
+  var closeBtn = document.getElementById('chatbotClose');
+  var messages = document.getElementById('chatbotMessages');
+  var input = document.getElementById('chatbotInput');
+  var sendBtn = document.getElementById('chatbotSend');
+  if (!toggle || !win) return;
+  toggle.addEventListener('click', function() {
+    win.classList.toggle('open');
+    if (win.classList.contains('open')) { toggle.style.display = 'none'; input.focus(); }
+  });
+  closeBtn.addEventListener('click', function() {
+    win.classList.remove('open');
+    toggle.style.display = 'flex';
+  });
+  function sendMessage() {
+    var text = input.value.trim();
+    if (!text) return;
+    var userDiv = document.createElement('div');
+    userDiv.className = 'chat-message user';
+    userDiv.textContent = text;
+    messages.appendChild(userDiv);
+    input.value = '';
+    messages.scrollTop = messages.scrollHeight;
+    setTimeout(function() {
+      var botDiv = document.createElement('div');
+      botDiv.className = 'chat-message bot';
+      botDiv.innerHTML = 'Gracias por tu consulta. Para una respuesta rapida, contactanos por WhatsApp: <a href="https://wa.me/56981440854?text=' + encodeURIComponent(text) + '" target="_blank" style="color:var(--accent);">Abrir WhatsApp</a>';
+      messages.appendChild(botDiv);
+      messages.scrollTop = messages.scrollHeight;
+    }, 800);
+  }
+  sendBtn.addEventListener('click', sendMessage);
+  input.addEventListener('keydown', function(e) { if (e.key === 'Enter') { e.preventDefault(); sendMessage(); } });
+})();
+</script>
+
+<script>
+/**
+ * TuNorma - Main JavaScript
+ * Navbar scroll, mobile menu, FAQ accordion, lead popup, smooth scroll
+ */
+
+(function () {
+  'use strict';
+
+  // ========== NAVBAR SCROLL ==========
+  const navbar = document.getElementById('navbar');
+  const topBar = document.getElementById('topBar');
+  const closeTopBar = document.getElementById('closeTopBar');
+
+  function handleNavbarScroll() {
+    if (!navbar) return;
+    if (window.scrollY > 60) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  }
+
+  window.addEventListener('scroll', handleNavbarScroll, { passive: true });
+  handleNavbarScroll();
+
+  // Close top bar
+  if (closeTopBar && topBar) {
+    closeTopBar.addEventListener('click', function () {
+      topBar.style.display = 'none';
+      if (navbar) navbar.classList.remove('has-topbar');
+    });
+  }
+
+  // ========== HERO CAROUSEL ==========
+  var carousel = document.getElementById('heroCarousel');
+  if (carousel) {
+    var slides = carousel.querySelectorAll('.hero-slide');
+    var dots = document.querySelectorAll('.hero-dot');
+    var prevBtn = document.getElementById('heroPrev');
+    var nextBtn = document.getElementById('heroNext');
+    var progressBar = document.getElementById('heroProgress');
+    var currentSlide = 0;
+    var totalSlides = slides.length;
+    var autoPlayInterval = null;
+    var autoPlayDelay = 5000;
+
+    function goToSlide(index) {
+      if (index < 0) index = totalSlides - 1;
+      if (index >= totalSlides) index = 0;
+
+      slides[currentSlide].classList.remove('active');
+      dots[currentSlide].classList.remove('active');
+
+      currentSlide = index;
+
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+
+      // Reset progress bar
+      if (progressBar) {
+        progressBar.classList.remove('running');
+        void progressBar.offsetWidth; // force reflow
+        progressBar.classList.add('running');
+      }
+    }
+
+    function nextSlide() {
+      goToSlide(currentSlide + 1);
+    }
+
+    function prevSlide() {
+      goToSlide(currentSlide - 1);
+    }
+
+    function startAutoPlay() {
+      stopAutoPlay();
+      if (progressBar) {
+        progressBar.classList.remove('running');
+        void progressBar.offsetWidth;
+        progressBar.classList.add('running');
+      }
+      autoPlayInterval = setInterval(nextSlide, autoPlayDelay);
+    }
+
+    function stopAutoPlay() {
+      if (autoPlayInterval) {
+        clearInterval(autoPlayInterval);
+        autoPlayInterval = null;
+      }
+      if (progressBar) {
+        progressBar.classList.remove('running');
+      }
+    }
+
+    // Arrow navigation
+    if (prevBtn) prevBtn.addEventListener('click', function () { prevSlide(); startAutoPlay(); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { nextSlide(); startAutoPlay(); });
+
+    // Dot navigation
+    dots.forEach(function (dot) {
+      dot.addEventListener('click', function () {
+        goToSlide(parseInt(this.dataset.slide));
+        startAutoPlay();
+      });
+    });
+
+    // Pause on hover
+    carousel.addEventListener('mouseenter', stopAutoPlay);
+    carousel.addEventListener('mouseleave', startAutoPlay);
+
+    // Touch swipe support
+    var touchStartX = 0;
+    var touchEndX = 0;
+
+    carousel.addEventListener('touchstart', function (e) {
+      touchStartX = e.changedTouches[0].screenX;
+      stopAutoPlay();
+    }, { passive: true });
+
+    carousel.addEventListener('touchend', function (e) {
+      touchEndX = e.changedTouches[0].screenX;
+      var diff = touchStartX - touchEndX;
+      if (Math.abs(diff) > 50) {
+        if (diff > 0) nextSlide();
+        else prevSlide();
+      }
+      startAutoPlay();
+    }, { passive: true });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', function (e) {
+      var heroRect = carousel.getBoundingClientRect();
+      if (heroRect.top < window.innerHeight && heroRect.bottom > 0) {
+        if (e.key === 'ArrowLeft') { prevSlide(); startAutoPlay(); }
+        if (e.key === 'ArrowRight') { nextSlide(); startAutoPlay(); }
+      }
+    });
+
+    // Start auto-play
+    startAutoPlay();
+  }
+
+  // ========== MOBILE MENU ==========
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', function () {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu on link click
+    navLinks.querySelectorAll('.nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navLinks.classList.remove('active');
+      });
+    });
+  }
+
+  // ========== SMOOTH SCROLL ==========
+  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+    anchor.addEventListener('click', function (e) {
+      var targetId = this.getAttribute('href');
+      if (targetId === '#') return;
+
+      var target = document.querySelector(targetId);
+      if (target) {
+        e.preventDefault();
+        var offsetTop = target.getBoundingClientRect().top + window.pageYOffset - 80;
+        window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // ========== FAQ ACCORDION ==========
+  document.querySelectorAll('.faq-question').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = this.parentElement;
+      var answer = item.querySelector('.faq-answer');
+      var inner = answer.querySelector('.faq-answer-inner');
+      var isActive = item.classList.contains('active');
+
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(function (faqItem) {
+        faqItem.classList.remove('active');
+        faqItem.querySelector('.faq-answer').style.maxHeight = '0';
+      });
+
+      // Toggle current
+      if (!isActive) {
+        item.classList.add('active');
+        answer.style.maxHeight = inner.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // ========== CHECKBOX TOGGLE STYLING ==========
+  document.querySelectorAll('.checkbox-item input[type="checkbox"]').forEach(function (cb) {
+    cb.addEventListener('change', function () {
+      if (this.checked) {
+        this.closest('.checkbox-item').classList.add('checked');
+      } else {
+        this.closest('.checkbox-item').classList.remove('checked');
+      }
+    });
+  });
+
+  // ========== LEAD POPUP ==========
+  var leadPopup = document.getElementById('leadPopup');
+  var leadPopupClose = document.getElementById('leadPopupClose');
+  var leadForm = document.getElementById('leadForm');
+  var popupShown = sessionStorage.getItem('tunorma_popup_shown');
+
+  // Show popup after 30 seconds
+  if (leadPopup && !popupShown) {
+    setTimeout(function () {
+      if (!sessionStorage.getItem('tunorma_popup_shown')) {
+        leadPopup.classList.add('active');
+        sessionStorage.setItem('tunorma_popup_shown', '1');
+      }
+    }, 30000);
+
+    // Exit intent (mouse leaves viewport at top)
+    document.addEventListener('mouseout', function (e) {
+      if (
+        e.clientY < 10 &&
+        !sessionStorage.getItem('tunorma_popup_shown')
+      ) {
+        leadPopup.classList.add('active');
+        sessionStorage.setItem('tunorma_popup_shown', '1');
+      }
+    });
+  }
+
+  // Close popup
+  if (leadPopupClose && leadPopup) {
+    leadPopupClose.addEventListener('click', function () {
+      leadPopup.classList.remove('active');
+    });
+  }
+
+  // Close on overlay click
+  if (leadPopup) {
+    leadPopup.addEventListener('click', function (e) {
+      if (e.target === leadPopup) {
+        leadPopup.classList.remove('active');
+      }
+    });
+  }
+
+  // Lead form submit (static)
+  if (leadForm) {
+    leadForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = document.getElementById('leadEmail') ? document.getElementById('leadEmail').value : '';
+      var msg = 'Hola, solicito el Checklist DS 594 gratuito. Mi email es: ' + email;
+      window.open('https://wa.me/56981440854?text=' + encodeURIComponent(msg), '_blank');
+      leadForm.innerHTML =
+        '<div style="text-align:center;padding:20px;">' +
+        '<span style="font-size:3rem;">&#9989;</span>' +
+        '<h3 style="color:var(--primary);margin:12px 0;">Solicitud enviada</h3>' +
+        '<p style="color:var(--text-light);">Te enviaremos el checklist DS 594 a tu email en breve.</p>' +
+        '</div>';
+    });
+  }
+
+  // ========== CONTACT FORM (STATIC VERSION - WhatsApp) ==========
+  var contactForm = document.getElementById('contactForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nombre = document.getElementById('contactNombre') ? document.getElementById('contactNombre').value : '';
+      var email = document.getElementById('contactEmail') ? document.getElementById('contactEmail').value : '';
+      var telefono = document.getElementById('contactTelefono') ? document.getElementById('contactTelefono').value : '';
+      var empresa = document.getElementById('contactEmpresa') ? document.getElementById('contactEmpresa').value : '';
+      var mensaje = document.getElementById('contactMensaje') ? document.getElementById('contactMensaje').value : '';
+      var msg = 'Hola TuNorma, me contacto desde su web.' +
+        '\nNombre: ' + nombre +
+        (empresa ? '\nEmpresa: ' + empresa : '') +
+        (telefono ? '\nTelefono: ' + telefono : '') +
+        '\nEmail: ' + email +
+        '\nMensaje: ' + mensaje;
+      var waUrl = 'https://wa.me/56981440854?text=' + encodeURIComponent(msg);
+      window.open(waUrl, '_blank');
+      contactForm.innerHTML =
+        '<div style="text-align:center;padding:40px 20px;">' +
+        '<span style="font-size:3rem;">&#9989;</span>' +
+        '<h3 style="color:var(--primary);margin:12px 0;">Mensaje enviado</h3>' +
+        '<p style="color:var(--gray-600);">Se abrio WhatsApp. Te responderemos en maximo 2 horas habiles.</p>' +
+        '</div>';
+    });
+  }
+
+  // ========== LAZY LOADING IMAGES ==========
+  if ('IntersectionObserver' in window) {
+    var imgObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var img = entry.target;
+          if (img.dataset.src) {
+            img.src = img.dataset.src;
+            img.removeAttribute('data-src');
+          }
+          imgObserver.unobserve(img);
+        }
+      });
+    });
+
+    document.querySelectorAll('img[data-src]').forEach(function (img) {
+      imgObserver.observe(img);
+    });
+  }
+
+  // ========== SCROLL ANIMATIONS ==========
+  if ('IntersectionObserver' in window) {
+    var animObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+            animObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    document
+      .querySelectorAll('.service-card, .why-card, .testimonial-card, .faq-item')
+      .forEach(function (el) {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        animObserver.observe(el);
+      });
+  }
+})();
+
+</script>
+
+<script>
+/**
+ * TuNorma - Cotizador Automatico
+ * Calcula precios en tiempo real y envia cotizacion
+ */
+
+(function () {
+  'use strict';
+
+  var precios = {
+    extintores: { base: 15000, nombre: 'Extintores y Recarga DS 594' },
+    botiquines: { base: 25000, nombre: 'Botiquines Certificados' },
+    epp: { base: 12000, nombre: 'EPP y Senaletica' },
+    auditoria: { base: 90000, nombre: 'Auditoria de Cumplimiento' },
+    emergencia: { base: 120000, nombre: 'Plan Emergencia y Evacuacion' },
+    capacitacion: { base: 80000, nombre: 'Capacitacion RCP / Primeros Auxilios' },
+  };
+
+  var form = document.getElementById('cotizadorForm');
+  var resultPrecio = document.getElementById('resultPrecio');
+  var resultBreakdown = document.getElementById('resultBreakdown');
+  var trabajadoresInput = document.getElementById('cotTrabajadores');
+
+  if (!form) return;
+
+  // ========== CALCULO EN TIEMPO REAL ==========
+  function calcularPrecio() {
+    var checkboxes = form.querySelectorAll('input[name="servicios[]"]:checked');
+    var trabajadores = parseInt(trabajadoresInput ? trabajadoresInput.value : 0) || 0;
+    var total = 0;
+    var items = [];
+
+    // Factor por trabajadores
+    var factor = 1;
+    if (trabajadores > 50) {
+      factor = 1.5;
+    } else if (trabajadores > 20) {
+      factor = 1.2;
+    }
+
+    checkboxes.forEach(function (cb) {
+      var key = cb.value;
+      if (precios[key]) {
+        var precio = Math.round(precios[key].base * factor);
+        total += precio;
+        items.push({
+          nombre: precios[key].nombre,
+          precio: precio,
+        });
+      }
+    });
+
+    // Actualizar UI
+    if (resultPrecio) {
+      resultPrecio.textContent = '$' + formatNumber(total);
+    }
+
+    if (resultBreakdown) {
+      resultBreakdown.innerHTML = '';
+      items.forEach(function (item) {
+        var li = document.createElement('li');
+        li.innerHTML =
+          '<span>' + item.nombre + '</span>' +
+          '<span>$' + formatNumber(item.precio) + '</span>';
+        resultBreakdown.appendChild(li);
+      });
+
+      if (items.length > 0 && factor > 1) {
+        var li = document.createElement('li');
+        li.style.color = 'rgba(255,255,255,0.4)';
+        li.style.fontSize = '0.8125rem';
+        li.innerHTML =
+          '<span>Factor empresa (' + trabajadores + ' trabajadores)</span>' +
+          '<span>x' + factor + '</span>';
+        resultBreakdown.appendChild(li);
+      }
+
+      if (items.length === 0) {
+        resultBreakdown.innerHTML =
+          '<li style="text-align:center;color:rgba(255,255,255,0.4);border:none;">Selecciona servicios para ver el desglose</li>';
+      }
+    }
+
+    return { total: total, items: items };
+  }
+
+  // Listeners para calculo en tiempo real
+  form.querySelectorAll('input[name="servicios[]"]').forEach(function (cb) {
+    cb.addEventListener('change', calcularPrecio);
+  });
+
+  if (trabajadoresInput) {
+    trabajadoresInput.addEventListener('input', calcularPrecio);
+  }
+
+  // ========== ENVIO DE COTIZACION (STATIC VERSION - WhatsApp) ==========
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var calc = calcularPrecio();
+    var empresa = document.getElementById('cotEmpresa') ? document.getElementById('cotEmpresa').value : '';
+    var email = document.getElementById('cotEmail') ? document.getElementById('cotEmail').value : '';
+    var serviciosNombres = calc.items.map(function(i){ return i.nombre; }).join(', ');
+    var totalStr = '$' + formatNumber(calc.total);
+    var msg = 'Hola TuNorma, quiero cotizar servicios DS 594.' +
+      '\nEmpresa: ' + empresa +
+      '\nServicios: ' + (serviciosNombres || 'a confirmar') +
+      '\nPrecio estimado: ' + totalStr +
+      '\nEmail: ' + email;
+    var waUrl = 'https://wa.me/56981440854?text=' + encodeURIComponent(msg);
+    window.open(waUrl, '_blank');
+    var resultDiv = document.getElementById('cotizadorResult');
+    if (resultDiv) {
+      resultDiv.innerHTML =
+        '<div style="text-align:center;padding:20px;">' +
+        '<span style="font-size:4rem;">&#9989;</span>' +
+        '<h3 style="color:#fff;margin:16px 0;">Cotizacion enviada</h3>' +
+        '<p style="color:rgba(255,255,255,0.7);">Se abrio WhatsApp con tu cotizacion. Te responderemos en maximo 2 horas.</p>' +
+        '<div class="result-price">' + totalStr + '</div>' +
+        '<small style="color:rgba(255,255,255,0.5);">+ IVA | Precio estimado</small>' +
+        '</div>';
+    }
+  });
+
+  // ========== HELPERS ==========
+  function formatNumber(num) {
+    return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  }
+})();
+
+</script>
+
+</body>
+</html>
